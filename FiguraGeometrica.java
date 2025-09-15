@@ -2,11 +2,11 @@ public abstract class FiguraGeometrica implements CalculosGeometricos{
 
   private String cor;
   private int  id;
-  //private static int totalFiguras;
+  private static int totalFiguras = 0;
 
   void FiguraGeometrica(String cor){
     this.cor = cor;
-    this.id = totalFiguras;
+    this.id = ++this.totalFiguras;
   }
 
   public String getCor(){
@@ -15,7 +15,9 @@ public abstract class FiguraGeometrica implements CalculosGeometricos{
   public void setCor(String cor){
     this.cor = cor;
   }
-
+  public static int getTotalFiguras(){
+    return this.totalFiguras;
+  }
   public String getInfo(){
     return "ID: " /*+ this.id*/ + ", Cor: " /* this.cor*/;
   }
