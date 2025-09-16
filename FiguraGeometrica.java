@@ -22,7 +22,7 @@ public abstract class FiguraGeometrica implements CalculosGeometricos{
     return totalFiguras;
   }
   public String getInfo(){
-    return "ID: " /*+ this.id*/ + ", Cor: " /* this.cor*/;
+    return "ID: " + this.id + ", Cor: " + this.cor;
   }
   public abstract String getDetalhes();
   
