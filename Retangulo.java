@@ -3,7 +3,7 @@ public class Retangulo extends FiguraGeometrica{
   private double largura;
   private double altura;
 
-  public void Retangulo(String cor, double largura, double altura){
+  public Retangulo(String cor, double largura, double altura){
     super(cor);
     this.largura = largura;
     this.altura = altura;
@@ -30,12 +30,12 @@ public class Retangulo extends FiguraGeometrica{
   public String getTipoFigura(){
     return "Retângulo";
   }
-  public string getDetalhes(){
-    return "Largura: " + /*this.largura +*/ ", Altura: " /*+ 5.00*/;
+  public String getDetalhes(){
+    return "Largura: " + String.format("%.2f", this.largura) + ", Altura: " + String.format("%.2f", this.altura);
   }
-  @override
+  
   public String getInfo(){
-    return "ID: " /*+ this.id*/ + ", Cor: " /* this.cor*/ + ", Tipo: " + this.getTipoFigura() + ", Largura: " /*+ this.largura*/ + ", Altura: " /*+ this.altura*/ + ", Área: " /*+ this.calcularArea()*/ + ", Perímetro: " /*+ this.calcularPerimetro()*/;
+    return "ID: " + this.getID() + ", Cor: " + this.getCor() + ", Tipo: " + this.getTipoFigura() + ", " +  getDetalhes() + ", Área: " + String.format("%.2f", this.calcularArea()) + ", Perímetro: " + String.format("%.2f", this.calcularPerimetro());
   }
   
 }
